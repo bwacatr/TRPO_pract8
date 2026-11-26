@@ -1,0 +1,59 @@
+﻿<Window x:Class="TRPO_pract8.TrainingSessionWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:TRPO_pract8"
+        mc:Ignorable="d"
+        Title="TrainingSessionWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+
+        <Grid.RowDefinitions>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="Окно тренировки" x:Name="titleBlock"/>
+
+        <StackPanel Grid.Row="1">
+            <TextBlock Text="Дата тренировки"/>
+            <DatePicker/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="2">
+            <TextBlock Text="Тип тренировки"/>
+            <ComboBox>
+                <ComboBoxItem Content="Силовая"/>
+                <ComboBoxItem Content="Кардио"/>
+                <ComboBoxItem Content="Функциональная"/>
+                <ComboBoxItem Content="Интервальная"/>
+                <ComboBoxItem Content="Восстановительная"/>
+            </ComboBox>
+        </StackPanel>
+
+        <StackPanel Grid.Row="3">
+            <TextBlock Text="Продолжительность в минутах"/>
+            <TextBox x:Name="durationBox"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="4">
+            <TextBlock Text="Нагрузка"/>
+            <TextBox x:Name="loadBox"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="5">
+            <TextBlock Text="Описание"/>
+            <TextBox x:Name="DescriptionBox"/>
+        </StackPanel>
+
+        <Button Content="Сохранить" Grid.Row="6" Click="Button_Click"/>
+    </Grid>
+</Window>

@@ -1,0 +1,46 @@
+﻿<Window x:Class="TRPO_pract8.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:TRPO_pract8"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <DockPanel LastChildFill="True">
+            <DockPanel DockPanel.Dock="Top" LastChildFill="False">
+                
+                <TextBlock Text="Тренировочный дневник"/>
+
+                
+                    <Button Content="Записать тренировку" DockPanel.Dock="Right" Click="Create_Click"/>
+                <Button Content="Изменить тренировку" DockPanel.Dock="Right" Click="Edit_Click"/>
+                <Button Content="Удалить тренировку" DockPanel.Dock="Right" Click="Button_Click"/>
+                
+            </DockPanel>
+            
+            <TextBlock Text="Записано тренировок: 0" DockPanel.Dock="Bottom"/>
+            <ListView ItemsSource="{Binding trainingList.Sessions}" SelectedItem="{Binding SelectedSession}">
+                <ListView.ItemTemplate>
+                    <DataTemplate>
+                        <DockPanel LastChildFill="False">
+                            <StackPanel DockPanel.Dock="Left">
+                                <TextBlock Text="{Binding Type}"/>
+                                <TextBlock Text="{Binding Load}"/>
+                                <TextBlock Text="{Binding Description}"/>
+                            </StackPanel>
+
+                            <StackPanel DockPanel.Dock="Right">
+                                <TextBlock Text="{Binding Date}"/>
+                                <TextBlock Text="{Binding Duration}"/>
+                            </StackPanel>
+                        </DockPanel>
+                    </DataTemplate>
+                </ListView.ItemTemplate>
+            </ListView>
+        </DockPanel>
+        
+        
+        
+    </Grid>
+</Window>

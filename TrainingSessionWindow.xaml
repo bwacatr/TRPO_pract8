@@ -4,8 +4,22 @@
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:TRPO_pract8"
+        xmlns:validators="clr-namespace:TRPO_pract8.ValidationRules"
         mc:Ignorable="d"
-        Title="TrainingSessionWindow" Height="450" Width="800">
+        Title="TrainingSessionWindow" Height="450" Width="250">
+
+    <Window.Resources>
+        <DataTemplate x:Key="ErrorTemplate">
+            <TextBlock Text="{Binding ErrorContent}" Foreground="Red" FontSize="12" TextWrapping="Wrap"/>
+        </DataTemplate>
+        <Style TargetType="Button">
+            <Setter Property="Background" Value="#FF7F50"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="BorderThickness" Value="0"/>
+        </Style>
+    </Window.Resources>
+
     <Grid>
         <Grid.ColumnDefinitions>
             <ColumnDefinition/>
@@ -21,39 +35,78 @@
             <RowDefinition/>
         </Grid.RowDefinitions>
 
-        <TextBlock Text="Окно тренировки" x:Name="titleBlock"/>
+        <TextBlock Text="Окно тренировки" x:Name="titleBlock" FontSize="24" Foreground="#2A4D9B" Margin="15,15,15,15"/>
 
         <StackPanel Grid.Row="1">
             <TextBlock Text="Дата тренировки"/>
-            <DatePicker/>
+            <DatePicker x:Name="datePicker">
+                <DatePicker.SelectedDate>
+                    <Binding Path="Date" UpdateSourceTrigger="PropertyChanged">
+                        <Binding.ValidationRules>
+                            <validators:DateRule ValidatesOnTargetUpdated="True"/>
+                        </Binding.ValidationRules>
+                    </Binding>
+                </DatePicker.SelectedDate>
+            </DatePicker>
+            <ItemsControl Margin="5,0" ItemsSource="{Binding ElementName=datePicker, Path=(Validation.Errors)}" ItemTemplate="{StaticResource ErrorTemplate}"/>
         </StackPanel>
 
         <StackPanel Grid.Row="2">
             <TextBlock Text="Тип тренировки"/>
-            <ComboBox>
+            <ComboBox x:Name="comboBoxType" SelectedValuePath="Content">
+                <ComboBox.SelectedValue>
+                    <Binding Path="Type" UpdateSourceTrigger="PropertyChanged">
+                        <Binding.ValidationRules>
+                            <validators:EmptyFieldRule ValidatesOnTargetUpdated="True"/>
+                            <validators:TrainingTypeRule ValidatesOnTargetUpdated="True"/>
+                        </Binding.ValidationRules>
+                    </Binding>
+                </ComboBox.SelectedValue>
                 <ComboBoxItem Content="Силовая"/>
                 <ComboBoxItem Content="Кардио"/>
                 <ComboBoxItem Content="Функциональная"/>
                 <ComboBoxItem Content="Интервальная"/>
                 <ComboBoxItem Content="Восстановительная"/>
             </ComboBox>
+            <ItemsControl Margin="5,0" ItemsSource="{Binding ElementName=comboBoxType, Path=(Validation.Errors)}" ItemTemplate="{StaticResource ErrorTemplate}"/>
         </StackPanel>
 
         <StackPanel Grid.Row="3">
             <TextBlock Text="Продолжительность в минутах"/>
-            <TextBox x:Name="durationBox"/>
+            <TextBox x:Name="durationBox">
+                <TextBox.Text>
+                    <Binding Path="Duration" UpdateSourceTrigger="PropertyChanged">
+                        <Binding.ValidationRules>
+                            <validators:EmptyFieldRule ValidatesOnTargetUpdated="True"/>
+                            <validators:DurationRule ValidatesOnTargetUpdated="True"/>
+                        </Binding.ValidationRules>
+                    </Binding>
+                </TextBox.Text>
+            </TextBox>
+            <ItemsControl Margin="5,0" ItemsSource="{Binding ElementName=durationBox, Path=(Validation.Errors)}" ItemTemplate="{StaticResource ErrorTemplate}"/>
         </StackPanel>
 
         <StackPanel Grid.Row="4">
             <TextBlock Text="Нагрузка"/>
-            <TextBox x:Name="loadBox"/>
+            <TextBox x:Name="loadBox">
+                <TextBox.Text>
+                    <Binding Path="Load" UpdateSourceTrigger="PropertyChanged">
+                        <Binding.ValidationRules>
+                            <validators:EmptyFieldRule ValidatesOnTargetUpdated="True"/>
+                            <validators:WorkLoadRule ValidatesOnTargetUpdated="True"/>
+                        </Binding.ValidationRules>
+                    </Binding>
+                </TextBox.Text>
+            </TextBox>
+            <ItemsControl Margin="5,0" ItemsSource="{Binding ElementName=loadBox, Path=(Validation.Errors)}" ItemTemplate="{StaticResource ErrorTemplate}"/>
         </StackPanel>
 
         <StackPanel Grid.Row="5">
             <TextBlock Text="Описание"/>
-            <TextBox x:Name="DescriptionBox"/>
+            <TextBox x:Name="DescriptionBox" Text="{Binding Description}"/>
         </StackPanel>
 
-        <Button Content="Сохранить" Grid.Row="6" Click="Button_Click"/>
+        <Button Content="Сохранить" Grid.Row="6" Click="Save"/>
     </Grid>
+   
 </Window>

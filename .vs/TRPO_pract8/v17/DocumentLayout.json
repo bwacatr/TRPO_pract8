@@ -1,38 +1,61 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\st310-08\\Desktop\\Romanov_PR31\\TRPO_pract8\\",
+  "WorkspaceRootPath": "C:\\Users\\\u0410\u043D\u0430\u0442\u043E\u043B\u0438\u0439\\Desktop\\\u0437\u0430\u0434\u0430\u0447\u0438\\TRPO_pract8\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{0FA792B2-1D41-488F-AC93-F13CC020F0F8}|TRPO_pract8.csproj|c:\\users\\st310-08\\desktop\\romanov_pr31\\trpo_pract8\\trainingsessionwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0FA792B2-1D41-488F-AC93-F13CC020F0F8}|TRPO_pract8.csproj|solutionrelative:trainingsessionwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0FA792B2-1D41-488F-AC93-F13CC020F0F8}|TRPO_pract8.csproj|c:\\users\\st310-08\\desktop\\romanov_pr31\\trpo_pract8\\trainingsessionwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{0FA792B2-1D41-488F-AC93-F13CC020F0F8}|TRPO_pract8.csproj|c:\\users\\\u0430\u043D\u0430\u0442\u043E\u043B\u0438\u0439\\desktop\\\u0437\u0430\u0434\u0430\u0447\u0438\\trpo_pract8\\trainingsessionwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{0FA792B2-1D41-488F-AC93-F13CC020F0F8}|TRPO_pract8.csproj|solutionrelative:trainingsessionwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0FA792B2-1D41-488F-AC93-F13CC020F0F8}|TRPO_pract8.csproj|c:\\users\\st310-08\\desktop\\romanov_pr31\\trpo_pract8\\trainingsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0FA792B2-1D41-488F-AC93-F13CC020F0F8}|TRPO_pract8.csproj|c:\\users\\\u0430\u043D\u0430\u0442\u043E\u043B\u0438\u0439\\desktop\\\u0437\u0430\u0434\u0430\u0447\u0438\\trpo_pract8\\trainingsessionwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FA792B2-1D41-488F-AC93-F13CC020F0F8}|TRPO_pract8.csproj|solutionrelative:trainingsessionwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA792B2-1D41-488F-AC93-F13CC020F0F8}|TRPO_pract8.csproj|c:\\users\\\u0430\u043D\u0430\u0442\u043E\u043B\u0438\u0439\\desktop\\\u0437\u0430\u0434\u0430\u0447\u0438\\trpo_pract8\\trainingsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0FA792B2-1D41-488F-AC93-F13CC020F0F8}|TRPO_pract8.csproj|solutionrelative:trainingsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0FA792B2-1D41-488F-AC93-F13CC020F0F8}|TRPO_pract8.csproj|c:\\users\\st310-08\\desktop\\romanov_pr31\\trpo_pract8\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0FA792B2-1D41-488F-AC93-F13CC020F0F8}|TRPO_pract8.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0FA792B2-1D41-488F-AC93-F13CC020F0F8}|TRPO_pract8.csproj|c:\\users\\st310-08\\desktop\\romanov_pr31\\trpo_pract8\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{0FA792B2-1D41-488F-AC93-F13CC020F0F8}|TRPO_pract8.csproj|c:\\users\\\u0430\u043D\u0430\u0442\u043E\u043B\u0438\u0439\\desktop\\\u0437\u0430\u0434\u0430\u0447\u0438\\trpo_pract8\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{0FA792B2-1D41-488F-AC93-F13CC020F0F8}|TRPO_pract8.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0FA792B2-1D41-488F-AC93-F13CC020F0F8}|TRPO_pract8.csproj|c:\\users\\st310-08\\desktop\\romanov_pr31\\trpo_pract8\\traininginfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0FA792B2-1D41-488F-AC93-F13CC020F0F8}|TRPO_pract8.csproj|solutionrelative:traininginfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0FA792B2-1D41-488F-AC93-F13CC020F0F8}|TRPO_pract8.csproj|c:\\users\\\u0430\u043D\u0430\u0442\u043E\u043B\u0438\u0439\\desktop\\\u0437\u0430\u0434\u0430\u0447\u0438\\trpo_pract8\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FA792B2-1D41-488F-AC93-F13CC020F0F8}|TRPO_pract8.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0FA792B2-1D41-488F-AC93-F13CC020F0F8}|TRPO_pract8.csproj|c:\\users\\st310-08\\desktop\\romanov_pr31\\trpo_pract8\\traininglist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\\u0410\u043D\u0430\u0442\u043E\u043B\u0438\u0439\\AppData\\Local\\Temp\\.vsdbgsrc\\5917cbb70f9b28a245decce13428c9b8b0242b7bced3975c23780bdc4e8c9caa\\XamlReader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA792B2-1D41-488F-AC93-F13CC020F0F8}|TRPO_pract8.csproj|c:\\users\\\u0430\u043D\u0430\u0442\u043E\u043B\u0438\u0439\\desktop\\\u0437\u0430\u0434\u0430\u0447\u0438\\trpo_pract8\\traininglist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0FA792B2-1D41-488F-AC93-F13CC020F0F8}|TRPO_pract8.csproj|solutionrelative:traininglist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0FA792B2-1D41-488F-AC93-F13CC020F0F8}|TRPO_pract8.csproj|c:\\users\\st310-08\\desktop\\romanov_pr31\\trpo_pract8\\trainingsessionwindow.xaml||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{0FA792B2-1D41-488F-AC93-F13CC020F0F8}|TRPO_pract8.csproj|solutionrelative:trainingsessionwindow.xaml||{8B382828-6202-11D1-8870-0000F87579D2}"
+      "AbsoluteMoniker": "D:0:0:{0FA792B2-1D41-488F-AC93-F13CC020F0F8}|TRPO_pract8.csproj|c:\\users\\\u0430\u043D\u0430\u0442\u043E\u043B\u0438\u0439\\desktop\\\u0437\u0430\u0434\u0430\u0447\u0438\\trpo_pract8\\validationrules\\trainingtyperule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FA792B2-1D41-488F-AC93-F13CC020F0F8}|TRPO_pract8.csproj|solutionrelative:validationrules\\trainingtyperule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA792B2-1D41-488F-AC93-F13CC020F0F8}|TRPO_pract8.csproj|c:\\users\\\u0430\u043D\u0430\u0442\u043E\u043B\u0438\u0439\\desktop\\\u0437\u0430\u0434\u0430\u0447\u0438\\trpo_pract8\\validationrules\\durationrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FA792B2-1D41-488F-AC93-F13CC020F0F8}|TRPO_pract8.csproj|solutionrelative:validationrules\\durationrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA792B2-1D41-488F-AC93-F13CC020F0F8}|TRPO_pract8.csproj|c:\\users\\\u0430\u043D\u0430\u0442\u043E\u043B\u0438\u0439\\desktop\\\u0437\u0430\u0434\u0430\u0447\u0438\\trpo_pract8\\validationrules\\daterule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FA792B2-1D41-488F-AC93-F13CC020F0F8}|TRPO_pract8.csproj|solutionrelative:validationrules\\daterule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA792B2-1D41-488F-AC93-F13CC020F0F8}|TRPO_pract8.csproj|c:\\users\\\u0430\u043D\u0430\u0442\u043E\u043B\u0438\u0439\\desktop\\\u0437\u0430\u0434\u0430\u0447\u0438\\trpo_pract8\\converters\\minutestohoursconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FA792B2-1D41-488F-AC93-F13CC020F0F8}|TRPO_pract8.csproj|solutionrelative:converters\\minutestohoursconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA792B2-1D41-488F-AC93-F13CC020F0F8}|TRPO_pract8.csproj|c:\\users\\\u0430\u043D\u0430\u0442\u043E\u043B\u0438\u0439\\desktop\\\u0437\u0430\u0434\u0430\u0447\u0438\\trpo_pract8\\trpo_pract8.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0FA792B2-1D41-488F-AC93-F13CC020F0F8}|TRPO_pract8.csproj|solutionrelative:trpo_pract8.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA792B2-1D41-488F-AC93-F13CC020F0F8}|TRPO_pract8.csproj|c:\\users\\\u0430\u043D\u0430\u0442\u043E\u043B\u0438\u0439\\desktop\\\u0437\u0430\u0434\u0430\u0447\u0438\\trpo_pract8\\validationrules\\workloadrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FA792B2-1D41-488F-AC93-F13CC020F0F8}|TRPO_pract8.csproj|solutionrelative:validationrules\\workloadrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA792B2-1D41-488F-AC93-F13CC020F0F8}|TRPO_pract8.csproj|c:\\users\\\u0430\u043D\u0430\u0442\u043E\u043B\u0438\u0439\\desktop\\\u0437\u0430\u0434\u0430\u0447\u0438\\trpo_pract8\\validationrules\\emptyfieldrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FA792B2-1D41-488F-AC93-F13CC020F0F8}|TRPO_pract8.csproj|solutionrelative:validationrules\\emptyfieldrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -42,28 +65,105 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "TrainingInfo.cs",
-              "DocumentMoniker": "C:\\Users\\st310-08\\Desktop\\Romanov_PR31\\TRPO_pract8\\TrainingInfo.cs",
-              "RelativeDocumentMoniker": "TrainingInfo.cs",
-              "ToolTip": "C:\\Users\\st310-08\\Desktop\\Romanov_PR31\\TRPO_pract8\\TrainingInfo.cs",
-              "RelativeToolTip": "TrainingInfo.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "TrainingSessionWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043D\u0430\u0442\u043E\u043B\u0438\u0439\\Desktop\\\u0437\u0430\u0434\u0430\u0447\u0438\\TRPO_pract8\\TrainingSessionWindow.xaml",
+              "RelativeDocumentMoniker": "TrainingSessionWindow.xaml",
+              "ToolTip": "C:\\Users\\\u0410\u043D\u0430\u0442\u043E\u043B\u0438\u0439\\Desktop\\\u0437\u0430\u0434\u0430\u0447\u0438\\TRPO_pract8\\TrainingSessionWindow.xaml",
+              "RelativeToolTip": "TrainingSessionWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-26T11:19:37.544Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TrainingSessionWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043D\u0430\u0442\u043E\u043B\u0438\u0439\\Desktop\\\u0437\u0430\u0434\u0430\u0447\u0438\\TRPO_pract8\\TrainingSessionWindow.xaml.cs",
+              "RelativeDocumentMoniker": "TrainingSessionWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043D\u0430\u0442\u043E\u043B\u0438\u0439\\Desktop\\\u0437\u0430\u0434\u0430\u0447\u0438\\TRPO_pract8\\TrainingSessionWindow.xaml.cs",
+              "RelativeToolTip": "TrainingSessionWindow.xaml.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAkwDQAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-26T12:12:45.773Z",
+              "WhenOpened": "2026-11-26T11:40:15.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DurationRule.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043D\u0430\u0442\u043E\u043B\u0438\u0439\\Desktop\\\u0437\u0430\u0434\u0430\u0447\u0438\\TRPO_pract8\\ValidationRules\\DurationRule.cs",
+              "RelativeDocumentMoniker": "ValidationRules\\DurationRule.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043D\u0430\u0442\u043E\u043B\u0438\u0439\\Desktop\\\u0437\u0430\u0434\u0430\u0447\u0438\\TRPO_pract8\\ValidationRules\\DurationRule.cs",
+              "RelativeToolTip": "ValidationRules\\DurationRule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T18:58:30.905Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TrainingSession.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043D\u0430\u0442\u043E\u043B\u0438\u0439\\Desktop\\\u0437\u0430\u0434\u0430\u0447\u0438\\TRPO_pract8\\TrainingSession.cs",
+              "RelativeDocumentMoniker": "TrainingSession.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043D\u0430\u0442\u043E\u043B\u0438\u0439\\Desktop\\\u0437\u0430\u0434\u0430\u0447\u0438\\TRPO_pract8\\TrainingSession.cs",
+              "RelativeToolTip": "TrainingSession.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAiwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T11:31:22.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TRPO_pract8",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043D\u0430\u0442\u043E\u043B\u0438\u0439\\Desktop\\\u0437\u0430\u0434\u0430\u0447\u0438\\TRPO_pract8\\TRPO_pract8.csproj",
+              "RelativeDocumentMoniker": "TRPO_pract8.csproj",
+              "ToolTip": "C:\\Users\\\u0410\u043D\u0430\u0442\u043E\u043B\u0438\u0439\\Desktop\\\u0437\u0430\u0434\u0430\u0447\u0438\\TRPO_pract8\\TRPO_pract8.csproj",
+              "RelativeToolTip": "TRPO_pract8.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-27T19:01:57.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "WorkLoadRule.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043D\u0430\u0442\u043E\u043B\u0438\u0439\\Desktop\\\u0437\u0430\u0434\u0430\u0447\u0438\\TRPO_pract8\\ValidationRules\\WorkLoadRule.cs",
+              "RelativeDocumentMoniker": "ValidationRules\\WorkLoadRule.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043D\u0430\u0442\u043E\u043B\u0438\u0439\\Desktop\\\u0437\u0430\u0434\u0430\u0447\u0438\\TRPO_pract8\\ValidationRules\\WorkLoadRule.cs",
+              "RelativeToolTip": "ValidationRules\\WorkLoadRule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T18:58:48.319Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TrainingTypeRule.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043D\u0430\u0442\u043E\u043B\u0438\u0439\\Desktop\\\u0437\u0430\u0434\u0430\u0447\u0438\\TRPO_pract8\\ValidationRules\\TrainingTypeRule.cs",
+              "RelativeDocumentMoniker": "ValidationRules\\TrainingTypeRule.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043D\u0430\u0442\u043E\u043B\u0438\u0439\\Desktop\\\u0437\u0430\u0434\u0430\u0447\u0438\\TRPO_pract8\\ValidationRules\\TrainingTypeRule.cs",
+              "RelativeToolTip": "ValidationRules\\TrainingTypeRule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T18:58:44.779Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
               "Title": "TrainingList.cs",
-              "DocumentMoniker": "C:\\Users\\st310-08\\Desktop\\Romanov_PR31\\TRPO_pract8\\TrainingList.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043D\u0430\u0442\u043E\u043B\u0438\u0439\\Desktop\\\u0437\u0430\u0434\u0430\u0447\u0438\\TRPO_pract8\\TrainingList.cs",
               "RelativeDocumentMoniker": "TrainingList.cs",
-              "ToolTip": "C:\\Users\\st310-08\\Desktop\\Romanov_PR31\\TRPO_pract8\\TrainingList.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043D\u0430\u0442\u043E\u043B\u0438\u0439\\Desktop\\\u0437\u0430\u0434\u0430\u0447\u0438\\TRPO_pract8\\TrainingList.cs",
               "RelativeToolTip": "TrainingList.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -72,49 +172,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "TrainingSessionWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\st310-08\\Desktop\\Romanov_PR31\\TRPO_pract8\\TrainingSessionWindow.xaml.cs",
-              "RelativeDocumentMoniker": "TrainingSessionWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\st310-08\\Desktop\\Romanov_PR31\\TRPO_pract8\\TrainingSessionWindow.xaml.cs",
-              "RelativeToolTip": "TrainingSessionWindow.xaml.cs",
-              "ViewState": "AgIAABYAAAAAAAAAAAAAwCcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-26T11:40:15.949Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "TrainingSession.cs",
-              "DocumentMoniker": "C:\\Users\\st310-08\\Desktop\\Romanov_PR31\\TRPO_pract8\\TrainingSession.cs",
-              "RelativeDocumentMoniker": "TrainingSession.cs",
-              "ToolTip": "C:\\Users\\st310-08\\Desktop\\Romanov_PR31\\TRPO_pract8\\TrainingSession.cs",
-              "RelativeToolTip": "TrainingSession.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAwB8AAAAcAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-26T11:31:22.952Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "TrainingSessionWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\st310-08\\Desktop\\Romanov_PR31\\TRPO_pract8\\TrainingSessionWindow.xaml",
-              "RelativeDocumentMoniker": "TrainingSessionWindow.xaml",
-              "ToolTip": "C:\\Users\\st310-08\\Desktop\\Romanov_PR31\\TRPO_pract8\\TrainingSessionWindow.xaml",
-              "RelativeToolTip": "TrainingSessionWindow.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-11-26T11:19:37.544Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 3,
               "Title": "MainWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\st310-08\\Desktop\\Romanov_PR31\\TRPO_pract8\\MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043D\u0430\u0442\u043E\u043B\u0438\u0439\\Desktop\\\u0437\u0430\u0434\u0430\u0447\u0438\\TRPO_pract8\\MainWindow.xaml",
               "RelativeDocumentMoniker": "MainWindow.xaml",
-              "ToolTip": "C:\\Users\\st310-08\\Desktop\\Romanov_PR31\\TRPO_pract8\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\\u0410\u043D\u0430\u0442\u043E\u043B\u0438\u0439\\Desktop\\\u0437\u0430\u0434\u0430\u0447\u0438\\TRPO_pract8\\MainWindow.xaml",
               "RelativeToolTip": "MainWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-11-26T11:06:49.562Z",
@@ -122,49 +184,67 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
+              "Title": "XamlReader.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043D\u0430\u0442\u043E\u043B\u0438\u0439\\AppData\\Local\\Temp\\.vsdbgsrc\\5917cbb70f9b28a245decce13428c9b8b0242b7bced3975c23780bdc4e8c9caa\\XamlReader.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\5917cbb70f9b28a245decce13428c9b8b0242b7bced3975c23780bdc4e8c9caa\\XamlReader.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043D\u0430\u0442\u043E\u043B\u0438\u0439\\AppData\\Local\\Temp\\.vsdbgsrc\\5917cbb70f9b28a245decce13428c9b8b0242b7bced3975c23780bdc4e8c9caa\\XamlReader.cs [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\5917cbb70f9b28a245decce13428c9b8b0242b7bced3975c23780bdc4e8c9caa\\XamlReader.cs [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]",
+              "ViewState": "AgIAAOgBAAAAAAAAAAAswP4BAAACAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T19:55:28.153Z",
+              "EditorCaption": " [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\st310-08\\Desktop\\Romanov_PR31\\TRPO_pract8\\MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043D\u0430\u0442\u043E\u043B\u0438\u0439\\Desktop\\\u0437\u0430\u0434\u0430\u0447\u0438\\TRPO_pract8\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "MainWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\st310-08\\Desktop\\Romanov_PR31\\TRPO_pract8\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043D\u0430\u0442\u043E\u043B\u0438\u0439\\Desktop\\\u0437\u0430\u0434\u0430\u0447\u0438\\TRPO_pract8\\MainWindow.xaml.cs",
               "RelativeToolTip": "MainWindow.xaml.cs",
-              "ViewState": "AgIAACAAAAAAAAAAAAAAADIAAAA8AAAAAAAAAA==",
+              "ViewState": "AgIAABsAAAAAAAAAAAAwwDYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-26T11:06:48.121Z",
               "EditorCaption": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "Orientation": 0,
-      "VerticalTabListWidth": 256,
-      "FloatingWindowState": {
-        "Id": "a5d1f7a9-6022-47b1-a07a-c81ee47caf0c",
-        "Display": 0,
-        "X": 194,
-        "Y": 266,
-        "Width": 800,
-        "Height": 599,
-        "WindowState": 0
-      },
-      "DocumentGroups": [
-        {
-          "DockedWidth": 200,
-          "SelectedChildIndex": 0,
-          "Children": [
+            },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "TrainingSessionWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\st310-08\\Desktop\\Romanov_PR31\\TRPO_pract8\\TrainingSessionWindow.xaml",
-              "RelativeDocumentMoniker": "TrainingSessionWindow.xaml",
-              "ToolTip": "C:\\Users\\st310-08\\Desktop\\Romanov_PR31\\TRPO_pract8\\TrainingSessionWindow.xaml",
-              "RelativeToolTip": "TrainingSessionWindow.xaml",
-              "ViewState": "AgIAAAkAAAAAAAAAAIAwwBcAAAASAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-11-26T11:20:05.788Z",
+              "DocumentIndex": 10,
+              "Title": "MinutesToHoursConverter.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043D\u0430\u0442\u043E\u043B\u0438\u0439\\Desktop\\\u0437\u0430\u0434\u0430\u0447\u0438\\TRPO_pract8\\Converters\\MinutesToHoursConverter.cs",
+              "RelativeDocumentMoniker": "Converters\\MinutesToHoursConverter.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043D\u0430\u0442\u043E\u043B\u0438\u0439\\Desktop\\\u0437\u0430\u0434\u0430\u0447\u0438\\TRPO_pract8\\Converters\\MinutesToHoursConverter.cs",
+              "RelativeToolTip": "Converters\\MinutesToHoursConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T18:58:15.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DateRule.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043D\u0430\u0442\u043E\u043B\u0438\u0439\\Desktop\\\u0437\u0430\u0434\u0430\u0447\u0438\\TRPO_pract8\\ValidationRules\\DateRule.cs",
+              "RelativeDocumentMoniker": "ValidationRules\\DateRule.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043D\u0430\u0442\u043E\u043B\u0438\u0439\\Desktop\\\u0437\u0430\u0434\u0430\u0447\u0438\\TRPO_pract8\\ValidationRules\\DateRule.cs",
+              "RelativeToolTip": "ValidationRules\\DateRule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T18:58:25.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EmptyFieldRule.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043D\u0430\u0442\u043E\u043B\u0438\u0439\\Desktop\\\u0437\u0430\u0434\u0430\u0447\u0438\\TRPO_pract8\\ValidationRules\\EmptyFieldRule.cs",
+              "RelativeDocumentMoniker": "ValidationRules\\EmptyFieldRule.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043D\u0430\u0442\u043E\u043B\u0438\u0439\\Desktop\\\u0437\u0430\u0434\u0430\u0447\u0438\\TRPO_pract8\\ValidationRules\\EmptyFieldRule.cs",
+              "RelativeToolTip": "ValidationRules\\EmptyFieldRule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T18:58:36.127Z",
               "EditorCaption": ""
             }
           ]

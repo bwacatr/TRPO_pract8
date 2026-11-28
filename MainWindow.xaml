@@ -4,37 +4,50 @@
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:TRPO_pract8"
+        xmlns:converters="clr-namespace:TRPO_pract8.Converters"
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
+    <Window.Resources>
+        <converters:MinutesToHoursConverter x:Key="minToHourConverter"/>
+        <Style TargetType="Button">
+            <Setter Property="Background" Value="#FF7F50"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Padding" Value="10,5"/>
+        </Style>
+    </Window.Resources>
     <Grid>
         <DockPanel LastChildFill="True">
             <DockPanel DockPanel.Dock="Top" LastChildFill="False">
-                
-                <TextBlock Text="Тренировочный дневник"/>
+
+                <TextBlock Text="Тренировочный дневник" FontSize="24" Foreground="#2A4D9B" Margin="15,15,15,15"/>
 
                 
-                    <Button Content="Записать тренировку" DockPanel.Dock="Right" Click="Create_Click"/>
-                <Button Content="Изменить тренировку" DockPanel.Dock="Right" Click="Edit_Click"/>
-                <Button Content="Удалить тренировку" DockPanel.Dock="Right" Click="Button_Click"/>
+                    <Button Margin="5,5,5,5" Content="Записать тренировку" DockPanel.Dock="Right" Click="Create_Click"/>
+                <Button Margin="5,5,5,5" Content="Изменить тренировку" DockPanel.Dock="Right" Click="Edit_Click"/>
+                <Button Margin="5,5,5,5" Content="Удалить тренировку" DockPanel.Dock="Right" Click="Delete_Click"/>
                 
             </DockPanel>
-            
-            <TextBlock Text="Записано тренировок: 0" DockPanel.Dock="Bottom"/>
-            <ListView ItemsSource="{Binding trainingList.Sessions}" SelectedItem="{Binding SelectedSession}">
+
+            <TextBlock Text="Записано тренировок: 0" DockPanel.Dock="Bottom" FontSize="24" Background="#2A4D9B" Foreground="White" Margin="5,5,5,5" Padding="5"/>
+            <ListView HorizontalContentAlignment="Stretch" ItemsSource="{Binding TrainingList}" SelectedItem="{Binding SelectedSession}">
                 <ListView.ItemTemplate>
                     <DataTemplate>
-                        <DockPanel LastChildFill="False">
+                        <Border HorizontalAlignment="Stretch" BorderBrush="#2A4D9B" BorderThickness="2" Margin="5,5,5,5" Padding="5">
+                            <DockPanel LastChildFill="False">
                             <StackPanel DockPanel.Dock="Left">
-                                <TextBlock Text="{Binding Type}"/>
-                                <TextBlock Text="{Binding Load}"/>
-                                <TextBlock Text="{Binding Description}"/>
+                                <TextBlock HorizontalAlignment="Left" FontSize="18" Text="{Binding Type}"/>
+                                <TextBlock HorizontalAlignment="Left" Text="{Binding Load}"/>
+                                <TextBlock HorizontalAlignment="Left" Text="{Binding Description}"/>
                             </StackPanel>
 
-                            <StackPanel DockPanel.Dock="Right">
-                                <TextBlock Text="{Binding Date}"/>
-                                <TextBlock Text="{Binding Duration}"/>
+                            <StackPanel HorizontalAlignment="Right" DockPanel.Dock="Right">
+                                <TextBlock HorizontalAlignment="Right" Text="{Binding Date, StringFormat=dd.MM.yyyy}"/>
+                                <TextBlock HorizontalAlignment="Right" Text="{Binding Duration, Converter={StaticResource minToHourConverter}}"/>
                             </StackPanel>
                         </DockPanel>
+                        </Border>
                     </DataTemplate>
                 </ListView.ItemTemplate>
             </ListView>
